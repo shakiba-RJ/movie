@@ -3,7 +3,6 @@
 
 use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\Admin\CastController;
-use App\Http\Controllers\Admin\CategoriesController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\CategoryNewsController;
 use App\Http\Controllers\Admin\CollectionController;
@@ -28,14 +27,13 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 Route::resource('/Admin/categories', CategoryController::class)->names('categories');
-//Route::resource('/Admin/test', TestController::class)->names('categories');
 Route::resource('/Admin/category_news', CategoryNewsController::class)->names('category_news');
 Route::resource('/Admin/settings', SettingsController::class)->names('settings');
 Route::resource('/Admin/admins', AdminController::class)->names('admins');
 Route::resource('/Admin/casts', CastController::class)->names('casts');
 Route::resource('/Admin/tags', TagController::class)->names('tags');
-Route::resource('/Admin/tags', NewsController::class)->names('news');
-Route::resource('/Admin/tags', CollectionController::class)->names('collection');
+Route::resource('/Admin/news', NewsController::class)->names('news');
+Route::resource('/Admin/collection', CollectionController::class)->names('collection');
 Route::resource('/Admin/movies', MovieController::class)->names('movies');
 
 
