@@ -6,9 +6,11 @@ use App\Http\Controllers\Admin\CastController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\CategoryNewsController;
 use App\Http\Controllers\Admin\CollectionController;
+use App\Http\Controllers\Admin\CommentController;
 use App\Http\Controllers\Admin\MovieController;
 use App\Http\Controllers\Admin\NewsController;
 use App\Http\Controllers\Admin\TagController;
+use App\Http\Controllers\Admin\WatchlistController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\Admin\SettingsController;
 use Illuminate\Support\Facades\Route;
@@ -35,6 +37,8 @@ Route::resource('/Admin/tags', TagController::class)->names('tags');
 Route::resource('/Admin/news', NewsController::class)->names('news');
 Route::resource('/Admin/collection', CollectionController::class)->names('collection');
 Route::resource('/Admin/movies', MovieController::class)->names('movies');
+Route::resource('/Admin/watchlist', WatchlistController::class)->names('watchlist');
+Route::resource('/Admin/comments', CommentController::class)->names('comments');
 
 
 require __DIR__.'/auth.php';
