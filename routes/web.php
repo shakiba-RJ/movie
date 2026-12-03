@@ -5,8 +5,11 @@ use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\Admin\CastController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\CategoryNewsController;
+use App\Http\Controllers\Admin\Collection_movieController;
 use App\Http\Controllers\Admin\CollectionController;
 use App\Http\Controllers\Admin\CommentController;
+use App\Http\Controllers\Admin\Gallery_movieController;
+use App\Http\Controllers\Admin\GalleryController;
 use App\Http\Controllers\Admin\MovieController;
 use App\Http\Controllers\Admin\NewsController;
 use App\Http\Controllers\Admin\TagController;
@@ -39,6 +42,8 @@ Route::resource('/Admin/collection', CollectionController::class)->names('collec
 Route::resource('/Admin/movies', MovieController::class)->names('movies');
 Route::resource('/Admin/watchlist', WatchlistController::class)->names('watchlist');
 Route::resource('/Admin/comments', CommentController::class)->names('comments');
-
+Route::resource('/Admin/gallery', GalleryController::class)->names('gallery');
+Route::resource('/Admin/collection_movie', Collection_movieController::class)->names('collection_movie');
+Route::resource('/Admin/gallery_movie', Gallery_movieController::class)->names('gallery_movie');
 
 require __DIR__.'/auth.php';

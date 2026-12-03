@@ -5,6 +5,8 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Category;
 use App\Models\CategoryNews;
+use App\Models\Collection;
+use App\Models\Gallery;
 use App\Models\Movie;
 use Illuminate\Http\Request;
 
@@ -16,7 +18,9 @@ class MovieController extends Controller
     public function index()
     {
         $movies=Movie::all();
-        return view("Admin.Movies.index" , compact('movies'));
+        $collection=Collection::all();
+        $gallery=Gallery::all();
+        return view("Admin.Movies.index" , compact('movies','collection' , 'gallery'));
     }
 
     /**
