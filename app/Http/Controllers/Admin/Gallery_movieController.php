@@ -42,7 +42,7 @@ class Gallery_movieController extends Controller
             'movie_id' => $validated['movie_id'] ,
             'gallery_id' => $validated['gallery_id'] ,
         ]);
-        return redirect('Admin/gallery/')->with('status', 'با موفقیت ثبت شد.');
+        return redirect('Admin/movies/')->with('status', 'با موفقیت ثبت شد.');
     }
 
     /**

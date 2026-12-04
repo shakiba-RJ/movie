@@ -160,14 +160,14 @@
                                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
                                 </div>
 
-                                <form action="{{ route('gallery.store') }}" method="POST">
+                                <form action="{{ route('gallery_movie.store') }}" method="POST">
                                     @csrf
 
                                     <div class="modal-body">
                                         <input type="hidden" name="movie_id" value="{{ $movie->id }}">
 
                                         <label class="form-label">انتخاب گالری</label>
-                                        <select name="collection_id" class="form-select" required>
+                                        <select name="gallery_id" class="form-select" required>
                                             <option value="">انتخاب کنید</option>
 
                                             @foreach($gallery as $photo)

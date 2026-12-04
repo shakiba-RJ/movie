@@ -49,8 +49,8 @@
             </a>
             <ul class="menu-sub">
                 <li class="menu-item">
-                    <a href="index.html" class="menu-link">
-                        <div data-i18n="Analytics">Analytics</div>
+                    <a href="{{route('movies.index')}}" class="menu-link">
+                        <div data-i18n="MOVIE">MOVIE</div>
                     </a>
                 </li>
                 <li class="menu-item active">
@@ -59,18 +59,28 @@
                     </a>
                 </li>
                 <li class="menu-item">
-                    <a href="{{route('category_news.index')}}" class="menu-link">
-                        <div data-i18n="CATEGORYNEWS">CATEGORY NEWS</div>
+                    <a href="{{route('categories.index')}}" class="menu-link">
+                        <div data-i18n="CATEGORY">CATEGORY</div>
                     </a>
                 </li>
                 <li class="menu-item">
-                    <a href="app-logistics-dashboard.html" class="menu-link">
-                        <div data-i18n="Logistics">Logistics</div>
+                    <a href="{{route('news.index')}}" class="menu-link">
+                        <div data-i18n="NEWS">NEWS</div>
                     </a>
                 </li>
                 <li class="menu-item">
-                    <a href="app-academy-dashboard.html" class="menu-link">
-                        <div data-i18n="Academy">Academy</div>
+                    <a href="{{route('collection.index')}}" class="menu-link">
+                        <div data-i18n="COLLECTIONS">COLLECTIONS</div>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="{{route('comments.index')}}" class="menu-link">
+                        <div data-i18n="COMMENTS">COMMENTS</div>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="{{route('gallery.index')}}" class="menu-link">
+                        <div data-i18n="GALLERY">GALLERY</div>
                     </a>
                 </li>
             </ul>

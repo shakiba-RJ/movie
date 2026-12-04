@@ -24,7 +24,7 @@
                 @forelse($gallery as $item)
                     <tr>
                         <td>
-                            <img src="{{ asset('storage/'.$item->image) }}" width="70" height="50" style="object-fit: cover;" alt="">
+                            <img src="{{ asset('storage/'.$item->image) }}" width="50" height="70" style="object-fit: cover;" alt="">
                         </td>
                         <td>{{ $item->title }}</td>
                         <td>{{ $item->movie_id }}</td>
